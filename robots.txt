@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jaswanthv2207-sys.github.io/portfolio/sitemap.xml
